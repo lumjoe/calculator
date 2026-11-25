@@ -7,6 +7,8 @@ operator = input("choose +,-,*, /, or **:")
 #number input 2
 num2 = int(input ("Enter second number:"))
 
+
+
 #math operaters
 if operator == "+":
     print(num1, "+", num2, "=", num1 + num2)
