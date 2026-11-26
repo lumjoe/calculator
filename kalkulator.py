@@ -1,4 +1,3 @@
-
 #numer input 1
 num1 = float(input ("Enter first number:"))
 
@@ -10,19 +9,23 @@ num2 = float(input ("Enter second number:"))
 
 #math operaters
 if operator == "+":
-    print(num1, "+", num2, "=", num1 + num2)
+    result = num1+num2
 elif operator == "-":
-    print(num1, "-", num2,  "=", num1-num2 )
+    result = num1 - num2
 elif operator == "*":
-    print(num1,"*", num2, "=", num1 * num2)
+    result = num1 * num2
 elif operator == "**":
-    print(num1,"**", num2, "=", num1 ** num2)   
+    result = num1 ** num2
 elif operator == "/":
-    print(num1, "/", num2, "=", num1 / num2) 
-elif operator == "%":
-    print(num1, "% of", num2, "=", num1 / 100 * num2) 
+    result = num1 / num2
+
+elif operator == "%": 
+     result = num1 % num2
 else:
-    print("Oops!, try again")
+    print("Oops Try Again!")
+
+print(num1,operator, num2,"=", result)
+
 Again = (input ("continue ?" ))
 if Again == "no":
     breakpoint
